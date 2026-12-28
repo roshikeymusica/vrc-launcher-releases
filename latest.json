@@ -1,0 +1,16 @@
+{
+    "version":  "0.2.0",
+    "notes":  "- Launch profiles from the SteamVR dashboard. Turn it on under VR in Settings.\n- Check for and install new versions from the launcher.\n- Search profiles by name.\n- Set a photo and launch options while adding a profile.\n- The launcher remembers its window size and position, and can quit when you close the window.\n- Other VRChat instances can no longer be launched while VRChat is running in VR.\n- The tray menu opens faster.",
+    "notesByLanguage":  {
+                            "ko":  "- SteamVR 대시보드에서 프로필을 실행할 수 있습니다. 설정의 VR에서 켤 수 있습니다.\n- 새 버전을 확인하고 업데이트할 수 있습니다.\n- 프로필을 이름으로 검색할 수 있습니다.\n- 프로필을 추가할 때 사진과 실행 옵션을 함께 지정할 수 있습니다.\n- 창 크기와 위치를 기억합니다. 창을 닫을 때 런처를 종료하도록 설정할 수 있습니다.\n- VR 실행 중에는 다른 VRChat을 실행할 수 없습니다.\n- 트레이 메뉴가 더 빠르게 열립니다.",
+                            "en":  "- Launch profiles from the SteamVR dashboard. Turn it on under VR in Settings.\n- Check for and install new versions from the launcher.\n- Search profiles by name.\n- Set a photo and launch options while adding a profile.\n- The launcher remembers its window size and position, and can quit when you close the window.\n- Other VRChat instances can no longer be launched while VRChat is running in VR.\n- The tray menu opens faster.",
+                            "ja":  "- SteamVRダッシュボードからプロフィールを起動できます。設定のVRで有効にできます。\n- ランチャーから新しいバージョンを確認し、アップデートできます。\n- プロフィールを名前で検索できます。\n- プロフィールの追加時に、写真と起動オプションをまとめて設定できます。\n- ウィンドウのサイズと位置を記憶します。ウィンドウを閉じたときにランチャーを終了するように設定できます。\n- VRで起動中は、ほかのVRChatを起動できません。\n- トレイメニューがより速く開きます。"
+                        },
+    "pub_date":  "2026-12-28T15:51:49Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbExsWTh1WnBSNW5LL3RIS2t6eTc2dm9HTDgrU1V1SDFKSm1tbkRTMlZDK3VuZTVGV3J2ZkZIeEJFZCtLalRYRCszZWNyWXdENjVJNnZOMlVVdVQ2U0JBN0M5V3pwK0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDczMTA4CWZpbGU6VlJDIExhdW5jaGVyXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMAphbjBmN1Jpemd2blVuR1lRUUZaRVk2MjkrVWFtYTBhK1FZMFFFZEZQN0cxLzN5QnJRR1NXcGQwY3NjblphM0djRjlRSUVwNnkxZTg5REQwV1UzRVNCZz09Cg==",
+                                             "url":  "https://github.com/roshikeymusica/vrc-launcher-releases/releases/download/v0.2.0/vrc-launcher_0.2.0_x64-setup.exe"
+                                         }
+                  }
+}
